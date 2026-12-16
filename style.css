@@ -6,3 +6,20 @@ body {
 .gradient-background {
   background-image: linear-gradient(to top, #fff1eb 0%, #ace0f9 100%);
 }
+
+.project-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.project-img:hover {
+    transform: scale(0.9);
+}
+
+.footerlogos {
+  height: 30px;
+}
